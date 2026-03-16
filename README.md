@@ -5,7 +5,9 @@ Discord bot using `discord.py` and **Ollama** (local) with tool calling. No clou
 It is an agent because you talk to it in a server channel with instructions, and it uses the local model to execute tasks in your server.
 
 ex.
+
 You: "Make a role called Moderator."
+
 Agent: *makes the Moderator role*
 
 ## Setup
@@ -22,7 +24,7 @@ Agent: *makes the Moderator role*
 
 2. **Environment**
 
-   - Copy `.env.example` to `.env` and set:
+   - Create a `.env` file and set:
      - `DISCORD_BOT_TOKEN` — your Discord bot token  
      - `OLLAMA_MODEL` — default `llama3.2:3b`
    - No API key needed for Ollama.
